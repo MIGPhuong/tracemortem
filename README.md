@@ -20,7 +20,7 @@ npm run check     # 27 core engine tests
 npm run build     # generates dist/
 ```
 
-Deploy the **contents of `dist/`** to GitHub Pages or another HTTPS static host. GitHub Actions workflows are included and will run after a repository is created and Pages source is set to GitHub Actions. See [PUBLISHING.md](PUBLISHING.md) for safe setup using the **MIGPhuong** account only. No backend, API key, account or CDN is required.
+The app is deployed from the public [MIGPhuong/tracemortem](https://github.com/MIGPhuong/tracemortem) repository through a successful GitHub Actions Pages workflow: **https://migphuong.github.io/tracemortem/**. For setup notes see [PUBLISHING.md](PUBLISHING.md). No backend, API key, account or CDN is required.
 
 ## What is implemented
 
@@ -62,11 +62,11 @@ This is deterministic forensic triage, not an AI root-cause oracle. Events are n
 - `tests/engine.test.mjs` — automated tests.
 - `scripts/build.mjs` — static output into `dist/`.
 - `.github/workflows/` — CI + GitHub Pages deployment.
-- `.kiro/` — **planning drafts** for future work, not evidence of completed Kiro usage.
+- `.kiro/` — project specs, steering, a configured `Stop` test hook, and evidence/verification matrix; this configuration does not establish which development steps used Kiro.
 
 ## Kiroween submission status
 
-A substantial verified Kiro development phase is still required. The current `.kiro` specs and steering are **preparatory**. After Kiro is genuinely used to improve the product, update the project story, document the actual tool usage and verify the resulting commits. A real demo video and publicly reachable HTTPS site must also be completed before final submission.
+The entrant reports having used Kiro along with other development tools. Source code and Kiro workspace files are available publicly, but this repo does not identify specific Kiro-assisted edits or establish that the newly configured `Stop` hook has run. Accurately describe actual Kiro contributions in the Devpost technology answer. The static HTTPS deployment succeeded; a public YouTube demo and the entrant's required declarations remain before final submission. See [submission readiness](docs/SUBMISSION_READINESS_2026.md).
 
 ## License
 
